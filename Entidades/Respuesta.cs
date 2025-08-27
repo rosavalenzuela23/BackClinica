@@ -8,8 +8,8 @@ namespace Entidades
 {
     class Respuesta
     {
-        string valoracion { set; get; }
+        string Valoracion { set; get; }
 
-        string rutaArchivo { set; get; }
+        string RutaArchivo { set; get; }
     }
 }

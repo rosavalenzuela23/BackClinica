@@ -8,8 +8,8 @@ namespace Entidades
 {
     class Empleado
     {
-        string usuario { set; get; }
+        string NombreUsuario { set; get; }
 
-        string contraseña { set; get; }
+        string Contrasenia { set; get; }
     }
 }

@@ -8,23 +8,23 @@ namespace Entidades
 {
     class Expediente
     {
-        string? enfermedadPrevia { set; get; }
+        string? EnfermedadPrevia { set; get; }
 
-        List<MedicamentoDelExpediente>? medicamentos { set; get; }
+        List<MedicamentoDelExpediente>? Medicamentos { set; get; }
 
-        Diagnostico? diagnostico { set; get; }
+        Diagnostico? Diagnostico { set; get; }
 
-        string antecedente { set; get; }
+        string Antecedente { set; get; }
 
-        string preguntaMagica { set; get; }
+        string PreguntaMagica { set; get; }
 
-        List<IntegranteHogar> integrantesHogar { set; get; }
+        List<IntegranteHogar> IntegrantesHogar { set; get; }
 
-        List<FamiliaresConfianza>familiaresConfianzas { set; get; }
+        List<FamiliaresConfianza> FamiliaresDeConfianza { set; get; }
 
-        string motivoConsulta { set; get; }
+        string MotivoDeConsulta { set; get; }
 
-        List<Instrumento>instrumentos { set; get;  }
+        List<Instrumento> Instrumentos { set; get; }
 
     }
 }

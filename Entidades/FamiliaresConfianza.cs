@@ -10,10 +10,10 @@ namespace Entidades
     class FamiliaresConfianza
     {
 
-        string? nombre { set; get; }
+        string? Nombre { set; get; }
 
-        Parentesco parentesco { get; set; }
+        Parentesco Parentesco { get; set; }
 
-        string? telefono {set; get;}
+        string? Telefono {set; get;}
     }
 }

@@ -8,9 +8,9 @@ namespace Entidades
 {
     public class MedicamentoDelExpediente
     {
-        string? dosis { set; get; }
+        string? Dosis { set; get; }
 
-        string frecuencia { set; get; }
+        string Frecuencia { set; get; }
 
     }
 }

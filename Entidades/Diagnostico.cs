@@ -8,9 +8,9 @@ namespace Entidades
 {
     class Diagnostico
     {
-        string titulo { set; get; }
+        string Titulo { set; get; }
 
-        string descripcion { set; get; }
+        string Descripcion { set; get; }
 
     }
 }

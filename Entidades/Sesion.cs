@@ -8,9 +8,9 @@ namespace Entidades
 {
     class Sesion
     {
-        Problema problemaSesion { set; get; }
+        Problema ProblemaSesion { set; get; }
 
-        List<ComentarioSesion>comentarios { set; get; }
+        List<ComentarioSesion> Comentarios { set; get; }
 
     }
 }

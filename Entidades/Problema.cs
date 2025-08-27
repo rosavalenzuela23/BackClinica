@@ -8,21 +8,21 @@ namespace Entidades
 {
     class Problema
     {
-        string descripcion { set; get; }
+        string Descripcion { set; get; }
 
-        int intensidad { set; get; }
+        int Intensidad { set; get; }
 
-        string frecuencia { set; get; }
+        string Frecuencia { set; get; }
 
-        byte afectacionFamiliar { set; get; }
+        byte AfectacionFamiliar { set; get; }
 
-        byte afectacionSalud { set; get; }
+        byte AfectacionSalud { set; get; }
 
-        byte afectacionPareja { set; get; }
+        byte AfectacionPareja { set; get; }
 
-        byte afectacionAmigos { set; get; }
+        byte AfectacionAmigos { set; get; }
 
-        byte afectacionLaboral { set; get; }
+        byte AfectacionLaboral { set; get; }
 
 
     }

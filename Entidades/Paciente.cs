@@ -9,15 +9,15 @@ namespace Entidades
 {
     class Paciente
     {
-        string? telefonoEmergencia { get; set; }
+        string? TelefonoEmergencia { get; set; }
 
-        string nombre { get; set; }
+        string Nombre { get; set; }
 
-        TipoVivienda tipoVivienda { get; set; }
+        TipoVivienda TipoVivienda { get; set; }
 
-        string telefono { get; set; }
+        string Telefono { get; set; }
         
-        EstadoCivil estadoCivil { get; set; }
+        EstadoCivil EstadoCivil { get; set; }
 
     }
 }

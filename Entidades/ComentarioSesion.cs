@@ -9,14 +9,14 @@ namespace Entidades
 {
     class ComentarioSesion
     {
-        int numeroSesion { set; get; }
+        int NumeroSesion { set; get; }
 
-        LocalDate fecha { set; get; }
+        LocalDate Fecha { set; get; }
 
-        string aspectoMedir { set; get; }
+        string AspectoAMedir { set; get; }
 
-        byte inicio { set; get; }
+        byte Inicio { set; get; }
 
-        byte fin { set; get; }
+        byte Fin { set; get; }
     }
 }

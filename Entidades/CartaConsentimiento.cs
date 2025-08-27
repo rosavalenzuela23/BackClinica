@@ -9,7 +9,7 @@ namespace Entidades
     class CartaConsentimiento
     {
 
-        string rutaArchivo { set; get; }
+        string RutaArchivo { set; get; }
 
     }
 }

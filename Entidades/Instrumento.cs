@@ -8,9 +8,9 @@ namespace Entidades
 {
     class Instrumento
     {
-        string textoArchivo { set; get; }
+        string TextoArchivo { set; get; }
 
-        string rutaArchivo { set; get; }
+        string RutaArchivo { set; get; }
 
     }
 }

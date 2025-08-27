@@ -10,14 +10,14 @@ namespace Entidades
 {
     class IntegranteHogar
     {
-       string ocupacion { set; get; }
+       string Ocupacion { set; get; }
         
-        string nombre { set; get; }
+        string Nombre { set; get; }
 
-        string estatusRelacion { set; get; }
+        string EstadoRelacion { set; get; }
         
-        LocalDate fechaNacimient { set; get; }
+        LocalDate FechaNacimiento { set; get; }
 
-        Parentesco parentesco { get; set; }
+        Parentesco Parentesco { get; set; }
     }
 }

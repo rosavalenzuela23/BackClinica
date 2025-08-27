@@ -8,10 +8,9 @@ namespace Entidades
 {
     public class Medicamento  
     {
-        string nombre { set; get; }
+        string Nombre { set; get; }
 
-        string descripcion { set; get; }
-
+        string Descripcion { set; get; }
 
     }
 }
